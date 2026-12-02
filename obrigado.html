@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Obrigado pelo contato | CradleSoft</title>
+
+  <style>
+    body {
+      margin: 0;
+      padding: 0;
+      font-family: Arial, Helvetica, sans-serif;
+      background-color: #f6f6f6;
+      color: #333;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      height: 100vh;
+      text-align: center;
+      overflow: hidden;
+    }
+
+    /* Animação suave */
+    @keyframes fadeInUp {
+      0% {
+        opacity: 0;
+        transform: translateY(25px) scale(0.98);
+      }
+      100% {
+        opacity: 1;
+        transform: translateY(0) scale(1);
+      }
+    }
+
+    .container {
+      background: #fff;
+      padding: 40px 30px;
+      border-radius: 10px;
+      max-width: 420px;
+      width: 90%;
+      box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+      
+      /* Aplicação da animação */
+      animation: fadeInUp 0.7s ease-out forwards;
+    }
+
+    h1 {
+      font-size: 26px;
+      margin-bottom: 15px;
+      color: #FFA01F;
+    }
+
+    p {
+      font-size: 16px;
+      line-height: 1.5;
+      margin-bottom: 25px;
+    }
+
+    a {
+      display: inline-block;
+      padding: 12px 22px;
+      background-color: #FFA01F;
+      color: #fff;
+      text-decoration: none;
+      border-radius: 6px;
+      font-weight: bold;
+      transition: background 0.2s ease;
+    }
+
+    a:hover {
+      background-color: #db8b1c;
+    }
+  </style>
+</head>
+<body>
+
+  <div class="container">
+    <h1>Obrigado pelo contato!</h1>
+    <p>
+      Recebemos sua mensagem e nossa equipe retornará o mais breve possível.<br>
+      Agradecemos o interesse nos serviços da CradleSoft.
+    </p>
+    <a href="https://cradlesoft.com.br">Voltar ao site</a>
+  </div>
+
+</body>
+</html>
