@@ -8,13 +8,14 @@ Site estático (HTML, CSS e JavaScript) da CradleSoft: apresentação corporativ
 index.html      página principal
 obrigado.html   página de retorno do formulário de contato
 styles.css      estilos
+assets/         imagens (logos)
 ```
 
 ## Publicação
 
 Publicado no GitHub Pages em https://cradlesoft.com.br (`www` redireciona para o domínio sem www).
 
-- Cada push na `main` roda o workflow `.github/workflows/pages.yml`, que publica só `index.html`, `obrigado.html` e `styles.css`. Para incluir um arquivo novo no site, adicione-o ao passo "Montar pasta do site" do workflow.
+- Cada push na `main` roda o workflow `.github/workflows/pages.yml`, que publica só `index.html`, `obrigado.html`, `styles.css` e a pasta `assets/`. Para incluir um arquivo novo no site, adicione-o ao passo "Montar pasta do site" do workflow.
 - O HTTPS é emitido e renovado pelo GitHub. O domínio está configurado em Settings > Pages.
 - DNS (Registro.br): registros A do apex para os IPs do GitHub Pages (185.199.108.153 a 185.199.111.153) e CNAME `www` para `cradlesoftware.github.io`.
 - O formulário de contato usa o formsubmit.co e volta para `obrigado.html`.
