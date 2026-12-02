@@ -28,7 +28,7 @@ jobs:
       - name: Montar pasta do site
         run: |
           mkdir _site
-          cp index.html obrigado.html styles.css _site/
+          cp -r index.html obrigado.html styles.css assets _site/
 
       - name: Configurar Pages
         uses: actions/configure-pages@v5

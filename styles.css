@@ -101,25 +101,13 @@ a {
 
 .cs-logo {
   display: inline-flex;
-  align-items: center;
-  gap: 0.5rem;
+  flex-shrink: 0;
 }
 
-.cs-logo__icon {
-  width: 24px;
-  height: 24px;
-  border-radius: 8px;
-  background: var(--cs-primary);
-}
-
-.cs-logo__text {
-  font-weight: 700;
-  font-size: 1.8rem;
-}
-
-.cs-logo__text_f {
-  font-weight: 700;
-  font-size: 1.1rem;
+.cs-logo img {
+  display: block;
+  width: auto;
+  height: 44px;
 }
 
 .cs-nav {
