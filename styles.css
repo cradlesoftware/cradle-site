@@ -193,7 +193,7 @@ a {
 
 .cs-btn--outline:hover {
   border-color: var(--cs-primary);
-  color: var(--cs-primary);
+  color: var(--cs-dark);
   background: #fff7ea;
 }
 
