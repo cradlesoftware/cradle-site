@@ -8,13 +8,15 @@
   <link rel="icon" href="assets/favicon.svg" type="image/svg+xml" />
   <link rel="apple-touch-icon" href="assets/apple-touch-icon.png" />
 
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" />
+
   <style>
     body {
       margin: 0;
       padding: 0;
-      font-family: Arial, Helvetica, sans-serif;
-      background-color: #f6f6f6;
-      color: #333;
+      font-family: "Inter", system-ui, -apple-system, "Segoe UI", sans-serif;
+      background-color: #f5f6fa;
+      color: #5a5a5a;
       display: flex;
       align-items: center;
       justify-content: center;
@@ -45,6 +47,13 @@
       
       /* Aplicação da animação */
       animation: fadeInUp 0.7s ease-out forwards;
+    }
+
+    .logo {
+      display: block;
+      margin: 0 auto 28px;
+      width: auto;
+      height: 44px;
     }
 
     h1 {
@@ -78,6 +87,7 @@
 <body>
 
   <div class="container">
+    <img class="logo" src="assets/logo-header.png" alt="CradleSoft" width="191" height="44" />
     <h1>Obrigado pelo contato!</h1>
     <p>
       Recebemos sua mensagem e nossa equipe retornará o mais breve possível.<br>
